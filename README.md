@@ -1,2 +1,2 @@
 # issue
-vyes.ai issue
+ivec.ai issue
